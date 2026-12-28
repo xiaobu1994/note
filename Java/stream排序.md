@@ -64,7 +64,6 @@ public class SortDemo1 {
 }
 ```
 
-
 二、根据某个属性排序
 
 ```java
@@ -95,6 +94,7 @@ public class Person {
 }
 
 ```
+
 ```java
 package com.xiaobu.sort;
 

@@ -1,6 +1,7 @@
 >日志加载顺序：logback.xml -> application.properties -> logback-spring.xml
 
 ## logback.xml配置
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 从高到地低 OFF 、 FATAL 、 ERROR 、 WARN 、 INFO 、 DEBUG 、 TRACE 、 ALL -->
@@ -139,6 +140,7 @@ debug:当此属性设置为true时，将打印出logback内部日志信息，实
 ```
 
 ## application.properties 配置
+
 ```properties
 ########## Mybatis 自身配置 ##########
 logging.level.com.xiaobu=debug

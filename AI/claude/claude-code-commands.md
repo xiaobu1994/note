@@ -31,6 +31,7 @@
 | `--dangerously-skip-permissions` | 跳过所有工具权限确认（**高风险**，仅建议在隔离容器/沙箱中使用） | `claude --dangerously-skip-permissions` |
 
 > **提示**：Claude Code 也支持管道输入，例如：
+>
 > ```bash
 > git diff | claude -p "帮我做一次 Code Review，重点关注潜在 Bug"
 > ```

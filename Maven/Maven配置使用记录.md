@@ -1,7 +1,7 @@
 
 ## maven setting 元素解释
 
-```xml 
+```xml
 <localRepository>D:\apache-maven-3.3.9\repository</localRepository> #本地仓库路径
 <interactiveMode>true</interactiveMode> #是否需要和用户交互以获得输入。如果Maven需要和用户交互以获得输入，则设置成true，反之则应为false。默认为true。
 <usePluginRegistry>false</usePluginRegistry> #Maven是否需要使用plugin-registry.xml文件来管理插件版本。如果需要让Maven使用文件${user.home}/.m2/plugin-registry.xml来管理插件版本，则设为true。默认为false。
@@ -15,7 +15,7 @@
 <activeProfiles></activeProfiles> #激活配置
 ```
 
-## servers：
+## servers
 
 ```xml
 <!--配置服务端的一些设置。一些设置如安全证书不应该和pom.xml一起分发。这种类型的信息应该存在于构建服务器上的settings.xml文件中。-->
@@ -55,7 +55,7 @@
 </servers>
 ```
 
-## mirrors：
+## mirrors
 
 ```xml
 
@@ -71,7 +71,7 @@
 </mirrors>
   ```
 
-## profiles、repositories、pluginRepositories：
+## profiles、repositories、pluginRepositories
 
 ### 注意: profile的加载顺序是按profiles 里面的顺序来的 和activeProfiles的顺序没有关系
 
@@ -142,7 +142,7 @@
 </profiles>
   ```
 
-## activeProfiles：
+## activeProfiles
 
 ```xml
   <!--激活配置-->
@@ -177,6 +177,7 @@
 > 如果这里只勾选一个 这idea只会从这个私服里面去下载。 如果需要全部的私服就需要全部勾选.
 
 ## Idea执行maven 命令
+
 1、Debug/Run Maven
 
 Idea Debug/Run Maven mvn help:effective-settings(用于查看当前生效的POM内容**指的是idea配置的maven配置**)
@@ -185,20 +186,17 @@ Idea Debug/Run Maven mvn help:effective-settings(用于查看当前生效的POM�
 
 输入:
 
-```cmd 
+```cmd
 help:effective-settings
 ```
 
 ![1630209764(1).jpg](https://img-blog.csdnimg.cn/img_convert/b7275469d54329d4df82fef1ea76705d.png)
-
 
 ![1630210066(1).jpg](https://img-blog.csdnimg.cn/img_convert/6f7c55b2248ba50bce1960671ab96239.png)
 
 等价于
 
 ![1630210191(1).jpg](https://img-blog.csdnimg.cn/img_convert/c3e20a03ad8781699a51511712661c6a.png)
-
-
 
 2、 Terminal命令
 或者在Idea 的Terminal 执行相应的maven 命令(**指的是maven setting.xml配置的maven配置**) 因为Terminal 等价于CMD操作
@@ -224,4 +222,3 @@ help:effective-settings
 [Maven settings配置中的mirrorOf](https://liuzh.blog.csdn.net/article/details/21560089)
 
 [记录maven配置 mirrorOf 坑](https://blog.csdn.net/LD799989470LD/article/details/80257725)
-

@@ -1,5 +1,5 @@
 > spring.datasource.url 数据库的 JDBC URL。
-
+>
 > spring.datasource.jdbc-url 用来重写自定义连接池
 
 # jdbcUrl is required with driverClassName 这是HikariDataSource报的没有配置jdbc-url导致的
@@ -53,13 +53,13 @@ spring.datasource.slave.username=oracle
 
 org\apache\shardingsphere\shardingjdbc\spring\boot\SpringBootConfiguration.class报NPE
 
-```java 
+```java
 DataSource result = DataSourceUtil.getDataSource(dataSourceProps.get("type").toString(), dataSourceProps);
 ```
 
 shardingsphere的版本为 4.1.1
 
-```xml 
+```xml
 <dependency>
             <groupId>org.apache.shardingsphere</groupId>
             <artifactId>sharding-jdbc-spring-boot-starter</artifactId>

@@ -1,5 +1,4 @@
-##  Mysql通用查询日志
-
+## Mysql通用查询日志
 
 查看通用查询日志
 
@@ -28,33 +27,35 @@ log_output=FILE,TABLE
 命令行设置
 
 查询是否开启慢查询
+
 ```sql
 show variables like 'slow_query_log%';
 ```
 
-
-
 查询超时时间
+
 ```sql
 show variables like 'long_query_time%';
 ```
 
 开启慢查询
+
 ```sql
 set global slow_query_log=1;
 ```
+
 设置超时时间
+
 ```sql
 set global long_query_time=3;
 ```
 
-
 配置文件配置(开启慢查询和设置超时时间)
+
 ```properties
 slow_query_log=1
 slow_query_log_file=/var/lib/mysql/slow-log.log
 long_query_time=3
 ```
-
 
 两种方式都配置成功。使用命令行开启，重启服务后慢查询就会失效；修改配置文件的方式，会一直生效。

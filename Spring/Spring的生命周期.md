@@ -1,17 +1,16 @@
 
 ## Spring Bean的生命周期
 
-
 * 实例化 Instantiation
 * 属性赋值 Populate
 * 初始化 Initialization
 * 销毁 Destruction
 
-
 ![1615727858(1).jpg](http://ww1.sinaimg.cn/large/0062Ue2Wgy1gojqx1ja87j30eq0bzdgo.jpg)
 
 package org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.java
-```java 
+
+```java
  protected Object doCreateBean(String beanName, RootBeanDefinition mbd, @Nullable Object[] args) throws BeanCreationException {
         BeanWrapper instanceWrapper = null;
         if (mbd.isSingleton()) {
@@ -104,11 +103,9 @@ package org.springframework.beans.factory.support.AbstractAutowireCapableBeanFac
     }
 ```
 
-
-
 package org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.java
 
-```java 
+```java
 
 //如果一级缓存不包含beanName则添加入三级缓存然后删除二级缓存
  protected void addSingletonFactory(String beanName, ObjectFactory<?> singletonFactory) {
@@ -144,7 +141,6 @@ package org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.j
         return singletonObject;
     }
 ```
-
 
 参考:
 

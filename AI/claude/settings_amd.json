@@ -1,0 +1,79 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://developer.amd.com.cn/radeon/api",
+    "ANTHROPIC_AUTH_TOKEN": "rc-5bed02e86af38e78f4ec2591aeb4e3856b9c286839239c77",
+    "ANTHROPIC_MODEL": "DeepSeek-V4.1-Flash",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "922000",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-6-luna",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "gpt-6.1-terra",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4.8",
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1"
+  },
+  "permissions": {
+    "ask": [
+      "Bash(osascript *)",
+      "Bash(/usr/bin/osascript *)",
+      "Bash(*osascript*)",
+      "Bash(shortcuts *)",
+      "Bash(/usr/bin/shortcuts *)",
+      "Bash(*shortcuts run*)",
+      "Bash(security *)",
+      "Bash(/usr/bin/security *)",
+      "Bash(*security *)",
+      "Bash(*apple.notes*)",
+      "Bash(*apple.Notes*)",
+      "Bash(*Notes.app*)",
+      "Bash(*NoteStore*)",
+      "Bash(*\"Notes\"*)",
+      "Bash(*'Notes'*)",
+      "Bash(*备忘录*)",
+      "Bash(*apple.Passwords*)",
+      "Bash(*apple.passwords*)",
+      "Bash(*Passwords.app*)",
+      "Bash(*Keychain*)",
+      "Bash(*keychain*)",
+      "Bash(*密码*)",
+      "Bash(*钥匙串*)",
+      "Read(~/Library/Group Containers/group.com.apple.notes/**)",
+      "Read(~/Library/Containers/com.apple.Notes/**)",
+      "Edit(~/Library/Group Containers/group.com.apple.notes/**)",
+      "Write(~/Library/Group Containers/group.com.apple.notes/**)",
+      "Read(~/Library/Keychains/**)",
+      "Read(/Library/Keychains/**)",
+      "Edit(~/Library/Keychains/**)",
+      "Write(~/Library/Keychains/**)",
+      "Read(~/Library/Containers/com.apple.Passwords/**)",
+      "Read(~/Library/Group Containers/group.com.apple.passwords/**)",
+      "mcp__*notes*",
+      "mcp__*password*",
+      "mcp__*keychain*"
+    ]
+  },
+  "model": "haiku",
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|idle_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/notify.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/notify.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "theme": "dark"
+}

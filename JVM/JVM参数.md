@@ -25,9 +25,9 @@ XX:+HeapDumpOnOutOfMemoryError （参数表示当JVM发生OOM时，自动生成D
 ## SpringBoot 启动参数设置
 
 > SpringBoot会用JVM自身默认的配置策略。默认情况下 最大堆内存占用物理内存的1/4，如果应用程序超过该上限，则会抛出OutOfMemoryError异常。初始堆内存大小为物理内存的1/64。
-
+>
 > 如果应用程序运行在手机上或物理内存小于192M时，最大堆内存为物理内存的1/2，初始堆内存大小为物理内存的1/64， 但当初始堆内存最小为8MB，则为8MB。
-
+>
 > 默认空余堆内存小于40%时，JVM就会增大堆直到-Xmx的最大限制；空余堆内存大于70%时，JVM会减少堆直到 -Xms的最小限制。因
 
 ## idea设置java options
@@ -61,7 +61,3 @@ window
 ```text
 java -XX:+PrintFlagsFinal -version | findstr HeapSize
 ```
-
-
-
-

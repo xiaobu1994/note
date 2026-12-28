@@ -1,14 +1,14 @@
 ## 常用插件
 
 1. Alibaba Java Coding Guidelines
-2.  .ignore
-3.  Maven Helper
-4.  MyBatisCodeHelperPro (Marketplace Edition)
-5.  RestfulToolkit-fix
-6.  mybatis-log-plugin
-7.  GrepConsole
-8.  Save Actions
-9.  JRebel
+2. .ignore
+3. Maven Helper
+4. MyBatisCodeHelperPro (Marketplace Edition)
+5. RestfulToolkit-fix
+6. mybatis-log-plugin
+7. GrepConsole
+8. Save Actions
+9. JRebel
 10. JRebel-MyBatisPlus-Extension
 11. JProfiler
 12. Key Promoter X
@@ -16,7 +16,6 @@
 14. Rainbow Brackets
 15. HighlightBracketPair
 16. Atom Material Icons
-
 
 ### javadoc 设置
 

@@ -146,4 +146,3 @@ java -jar my-spring-boot.jar --spring.profiles.active=test
 java -jar my-spring-boot.jar --spring.profiles.active=prod
 
 ```
-

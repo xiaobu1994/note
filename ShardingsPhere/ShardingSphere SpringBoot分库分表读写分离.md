@@ -169,6 +169,7 @@ mybatis-plus.configuration.log-impl=org.apache.ibatis.logging.stdout.StdOutImpl
 
 
 ```
+
 application-druid.properties
 
 ```properties
@@ -238,7 +239,9 @@ mybatis-plus.configuration.log-impl=org.apache.ibatis.logging.stdout.StdOutImpl
 
 
 ```
+
 master.sql
+
 ```sql
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
@@ -292,7 +295,9 @@ CREATE TABLE `user1` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 ```
+
 slave0.sql
+
 ```sql
 /*
  Navicat Premium Data Transfer
@@ -504,6 +509,7 @@ public class User implements Serializable {
 ```
 
 Order
+
 ```java
 
 package com.xiaobu.entity;
@@ -564,6 +570,7 @@ public class Order implements Serializable {
 ```
 
 UserMapper
+
 ```java
 package com.xiaobu.mapper;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
@@ -603,6 +610,7 @@ public interface UserMapper extends BaseMapper<User> {
 
 }
 ```
+
 OrderMapper
 
 ```java
@@ -625,6 +633,7 @@ import org.apache.ibatis.annotations.Mapper;
 public interface OrderMapper extends BaseMapper<Order> {
 }
 ```
+
 UserMapper.xml
 
 ```xml
@@ -683,7 +692,6 @@ UserMapper.xml
 </mapper>
 ```
 
-
 OrderMapper.xml
 
 ```xml
@@ -705,7 +713,6 @@ OrderMapper.xml
   </sql>
 </mapper>
 ```
-
 
 UserService
 
@@ -776,6 +783,7 @@ public class OrderService extends ServiceImpl<OrderMapper, Order> {
 }
 
 ```
+
 UserController
 
 ```java
@@ -1195,11 +1203,12 @@ public class OrderTest {
 ```
 
 # 注意实体类的TableName不设置或者设置为
+
 @TableName(value = "user")
 
 orderMapper.xml user 非实际的 master0.user0或master1.user1
-## 需要手动设置主键的值 即使mysql设置自动增长也无效
 
+## 需要手动设置主键的值 即使mysql设置自动增长也无效
 
 shardingsphere 4.1 需要设置SQL sessionfactory 否则报
 >Property 'sqlSessionFactory' or 'sqlSessionTemplate' are required
